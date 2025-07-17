@@ -40,3 +40,62 @@
 
 ***
 <img width="394" height="384" alt="{6B217822-6E03-4B73-83DA-2726DBC4FC30}" src="https://github.com/user-attachments/assets/f007fce6-d68f-4075-a960-4dd20397617f" />
+
+# How to change Item
+1. Un zip the pack by right clicking and selecting "Extract all"
+2. Go to assets\minecraft\optifine\cit\pop\example where you should see 4 fiels
+<img width="312" height="99" alt="{4A5AE998-020F-48D2-AB07-9196693A17C5}" src="https://github.com/user-attachments/assets/4fd6265c-e7bf-4815-91b2-9b492cad8561" />
+
+3. Open the "pop.properties" file, and this is what you should have
+<img width="160" height="50" alt="{9C45AB7A-76D1-4539-83FC-32300F6146E6}" src="https://github.com/user-attachments/assets/bf3706f2-ae78-4680-b0bb-aa1af9305153" />
+
+4. To change the item simply change the 1st line to what ever item you wish
+<img width="172" height="48" alt="{4CFA6B76-BFA2-46F4-A78B-4C63C14097C1}" src="https://github.com/user-attachments/assets/27263d37-1f02-4e12-ae0a-14b2c0d20f96" />
+
+5. Now reload you texture pack by pressing F3+T
+6. finely take a "totem_of_undying" and rename it "Pop!"
+<img width="348" height="165" alt="{F3591261-4215-483A-91B0-18AEF6F51AC5}" src="https://github.com/user-attachments/assets/30b2757a-91ca-4d08-b949-c464642ca9f3" />
+
+***
+<img width="394" height="384" alt="{6B217822-6E03-4B73-83DA-2726DBC4FC30}" src="https://github.com/user-attachments/assets/f007fce6-d68f-4075-a960-4dd20397617f" />
+
+# How to change name
+1. Un zip the pack by right clicking and selecting "Extract all"
+2. Go to assets\minecraft\optifine\cit\pop\example where you should see 4 fiels
+<img width="312" height="99" alt="{4A5AE998-020F-48D2-AB07-9196693A17C5}" src="https://github.com/user-attachments/assets/4fd6265c-e7bf-4815-91b2-9b492cad8561" />
+
+3. Open the "pop.properties" file, and this is what you should have
+<img width="160" height="50" alt="{9C45AB7A-76D1-4539-83FC-32300F6146E6}" src="https://github.com/user-attachments/assets/bf3706f2-ae78-4680-b0bb-aa1af9305153" />
+
+4. To change the name simply change the 3rd line to what ever name you wish
+<img width="218" height="47" alt="{1B64255A-092A-4B60-AD74-DB37CA17029B}" src="https://github.com/user-attachments/assets/55cb1b5a-63cd-4ec3-a0b8-a53001093b0a" />
+
+5. Now reload you texture pack by pressing F3+T
+6. finely take a "totem_of_undying" and rename it "TVcraft01 pop"
+<img width="347" height="164" alt="{B4D8A576-14EB-491F-B947-375B23D44AB6}" src="https://github.com/user-attachments/assets/37e9d70d-d6ef-4cc3-89d5-07b733b131fd" />
+
+***
+<img width="394" height="384" alt="{6B217822-6E03-4B73-83DA-2726DBC4FC30}" src="https://github.com/user-attachments/assets/f007fce6-d68f-4075-a960-4dd20397617f" />
+
+# How to add more pops
+1. Un zip the pack by right clicking and selecting "Extract all"
+2. Go to assets\minecraft\optifine\cit\pop, in there you should see "box colors" and "example"
+<img width="170" height="99" alt="{DE842B16-EF8E-4395-BDD2-3A6AFD513C6F}" src="https://github.com/user-attachments/assets/6b75d727-c8ef-40f2-aa21-07c4554b4a74" />
+
+3. Simply duplicate the "example" file and rename it what ever you want
+**IMPORTENT** do not leave any space or els it won't work
+<img width="242" height="87" alt="{3DC711DE-8D87-4218-9FEF-CD711E414EDE}" src="https://github.com/user-attachments/assets/f32ca18d-d867-4ba3-b6ad-909c9170e6b0" />
+
+4. Next open the new folder and open "pop.properties"
+<img width="214" height="47" alt="{696E9218-A66E-476C-90D1-8C846EFB4535}" src="https://github.com/user-attachments/assets/fefc8e2b-fd33-4c16-9315-0cde08d6ed11" />
+
+5. Change the 3rd line to what ever name you want to give it
+**IMPORTENT** never have 2 items with the same name
+<img width="214" height="47" alt="{696E9218-A66E-476C-90D1-8C846EFB4535}" src="https://github.com/user-attachments/assets/d78c5356-e912-4e4c-a25d-3ff4e847de00" />
+
+6. Now reload you texture pack by pressing F3+T
+7. finely take a "totem_of_undying" and rename it "Nice pop"
+<img width="348" height="163" alt="{371F4A5C-BBDD-4467-947C-60A1EC3CAA4B}" src="https://github.com/user-attachments/assets/0bd0df89-439b-41d9-9fd3-256f5a1aa3b4" />
+
+***
+<img width="394" height="384" alt="{6B217822-6E03-4B73-83DA-2726DBC4FC30}" src="https://github.com/user-attachments/assets/f007fce6-d68f-4075-a960-4dd20397617f" />
