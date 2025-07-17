@@ -83,14 +83,18 @@
 <img width="170" height="99" alt="{DE842B16-EF8E-4395-BDD2-3A6AFD513C6F}" src="https://github.com/user-attachments/assets/6b75d727-c8ef-40f2-aa21-07c4554b4a74" />
 
 3. Simply duplicate the "example" file and rename it what ever you want
+
 **IMPORTENT** do not leave any space or els it won't work
+
 <img width="242" height="87" alt="{3DC711DE-8D87-4218-9FEF-CD711E414EDE}" src="https://github.com/user-attachments/assets/f32ca18d-d867-4ba3-b6ad-909c9170e6b0" />
 
 4. Next open the new folder and open "pop.properties"
 <img width="214" height="47" alt="{696E9218-A66E-476C-90D1-8C846EFB4535}" src="https://github.com/user-attachments/assets/fefc8e2b-fd33-4c16-9315-0cde08d6ed11" />
 
-5. Change the 3rd line to what ever name you want to give it
+5. Change the 3rd line to what ever name you want to give it.
+
 **IMPORTENT** never have 2 items with the same name
+
 <img width="214" height="47" alt="{696E9218-A66E-476C-90D1-8C846EFB4535}" src="https://github.com/user-attachments/assets/d78c5356-e912-4e4c-a25d-3ff4e847de00" />
 
 6. Now reload you texture pack by pressing F3+T
