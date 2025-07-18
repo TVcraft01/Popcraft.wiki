@@ -20,7 +20,7 @@
 
 ***
 
-<img width="450" height="411" alt="{534DFD5B-28F9-4653-A1B0-F4DED69023F2}" src="https://github.com/user-attachments/assets/633a0d03-41bc-4a0d-b3ba-a884aa414a43" />
+<img width="319" height="254" alt="{F671383A-AF0E-46C2-9E88-A702C80CD3DA}" src="https://github.com/user-attachments/assets/c3b6f349-80ae-4a50-8629-6c06b76c328b" />
 
 # How to change box color
 1. Un zip the pack by right clicking and selecting "Extract all".
