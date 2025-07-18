@@ -39,7 +39,7 @@
 <img width="347" height="163" alt="{FAE37F17-DD7C-4F96-B4DB-4CC7425F01F6}" src="https://github.com/user-attachments/assets/e4dbdb87-9587-41c8-9aad-780b39406aac" />
 
 ***
-<img width="394" height="384" alt="{6B217822-6E03-4B73-83DA-2726DBC4FC30}" src="https://github.com/user-attachments/assets/f007fce6-d68f-4075-a960-4dd20397617f" />
+<img width="312" height="252" alt="{96679291-7A12-4841-8446-E4E329CD81D0}" src="https://github.com/user-attachments/assets/07a44561-8917-441a-b960-d1870d1e7bb7" />
 
 # How to change Item
 1. Un zip the pack by right clicking and selecting "Extract all".
@@ -57,7 +57,7 @@
 <img width="348" height="165" alt="{F3591261-4215-483A-91B0-18AEF6F51AC5}" src="https://github.com/user-attachments/assets/30b2757a-91ca-4d08-b949-c464642ca9f3" />
 
 ***
-<img width="394" height="384" alt="{6B217822-6E03-4B73-83DA-2726DBC4FC30}" src="https://github.com/user-attachments/assets/f007fce6-d68f-4075-a960-4dd20397617f" />
+<img width="312" height="252" alt="{96679291-7A12-4841-8446-E4E329CD81D0}" src="https://github.com/user-attachments/assets/ba3fe65c-6b16-4106-a05a-1bac852e16d6" />
 
 # How to change name
 1. Un zip the pack by right clicking and selecting "Extract all".
