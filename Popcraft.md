@@ -104,4 +104,47 @@
 ***
 <img width="394" height="384" alt="{6B217822-6E03-4B73-83DA-2726DBC4FC30}" src="https://github.com/user-attachments/assets/f007fce6-d68f-4075-a960-4dd20397617f" />
 
-# ____________________________
+# Errors
+# Nothing
+<img width="507" height="302" alt="{E76E0B71-DA14-4BA2-BF23-FAF5B1F0CE7B}" src="https://github.com/user-attachments/assets/ef17066e-078e-4a40-b380-8f03ba329119" />
+
+***
+1. If nothing appears when you right the right name it might be because you no not have the [CIT Resewn](https://modrinth.com/mod/cit-resewn) or [Optifine](https://optifine.net/downloads)/[Optifabric](https://www.curseforge.com/minecraft/mc-mods/optifabric)
+2. It might be because you have a Space in a folder or file name
+<img width="80" height="21" alt="{731E9B8A-AB84-480D-B226-2774A535DC22}" src="https://github.com/user-attachments/assets/05bc5b62-5d32-44d8-a695-8a4e922667a6" />
+
+3. IT can also be caused by have 2x the same name in you "pop.properties".
+If it is something els let me now.
+
+# Only the model
+<img width="481" height="281" alt="{9CD43D69-DD24-4C7D-8859-FF6DB1047CF5}" src="https://github.com/user-attachments/assets/6a3f0251-3a2d-46d3-ac0e-c725882bdc36" />
+
+***
+1. If you pop look like this it means that no textures or not found and that you maybe didn't rename them correctly make shore to call the box texture "box_texture.png" and the skin "skin.png".
+<img width="323" height="115" alt="{23A5D790-DFF0-4D7B-A99C-BD55788A7DB9}" src="https://github.com/user-attachments/assets/0ef025fc-3efe-420b-8c28-228e3ab8d0f3" />
+
+2. if that didn't work go up and open the "pop.json" file, this is what you should see, if not copy and past the text below
+<img width="225" height="148" alt="{945F5D92-1907-4AFC-BD8F-39722ED2CD27}" src="https://github.com/user-attachments/assets/e5d0ffa0-d8a3-4957-b541-b6563763a67e" />
+
+***
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"texture_size": [128, 128],
+	"textures": {
+		"1": "skin",
+		"2": "box_texture",
+		"5": "skin",
+		"particle": "box_texture"
+	},
+***
+# Only box texture
+<img width="461" height="258" alt="{B4991718-6854-47E3-8919-07401D897C4A}" src="https://github.com/user-attachments/assets/77910d32-e1d2-46ff-878c-75e0f5a8df94" />
+
+1. If only the box texture shows up, you might have a problem with you skin name make shore that it is names "skin.png"
+2. If not try and redownloading it
+
+# Only skin texture
+<img width="458" height="249" alt="{EAAD6FEA-D7CB-4AA2-9658-DBEC8212EB83}" src="https://github.com/user-attachments/assets/aa0fb015-a69e-4464-ad81-9bae81f2ace9" />
+
+1. IF this is your case double check your box texture name it should be called "box_texture.png"
