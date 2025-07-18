@@ -128,25 +128,16 @@ If it is something els let me now.
 <img width="225" height="148" alt="{945F5D92-1907-4AFC-BD8F-39722ED2CD27}" src="https://github.com/user-attachments/assets/e5d0ffa0-d8a3-4957-b541-b6563763a67e" />
 
 ***
-
+	
 {
-
 	"format_version": "1.21.6",
-
 	"credit": "Made with Blockbench",
-
 	"texture_size": [128, 128],
-
 	"textures": {
-
 		"1": "skin",
-
 		"2": "box_texture",
-
 		"5": "skin",
-
 		"particle": "box_texture"
-
 	},
 
 ***
