@@ -11,7 +11,7 @@
 4. Replace the "skin.png" with your skin.
 <img width="315" height="115" alt="{C711F98A-256B-4D35-9EBD-1E7236758094}" src="https://github.com/user-attachments/assets/10a3772b-e4f3-43e5-8ef9-e8e6d58a6ae0" />
 
-5. Rename the skin fiel to "skin.png"
+5. Rename the skin file to "skin.png"
 <img width="301" height="99" alt="{6E95FA0D-5951-4E56-8A04-68F0748D8570}" src="https://github.com/user-attachments/assets/9d30a8bb-2b21-4e5c-b3d5-fe3ea07ff179" />
 
 6. Now reload you texture pack by pressing F3+T.
