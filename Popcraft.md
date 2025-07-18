@@ -129,17 +129,19 @@ If it is something els let me now.
 
 ***
 	
-{
-	"format_version": "1.21.6",
-	"credit": "Made with Blockbench",
-	"texture_size": [128, 128],
-	"textures": {
-		"1": "skin",
-		"2": "box_texture",
-		"5": "skin",
-		"particle": "box_texture"
-	},
-
+```json
+{ 
+  "format_version": "1.21.6",
+  "credit": "Made with Blockbench",
+  "texture_size": [128, 128],
+  "textures": {
+    "1": "skin",
+    "2": "box_texture",
+    "5": "skin",
+    "particle": "box_texture"
+  }
+}
+```
 ***
 # Only box texture
 <img width="461" height="258" alt="{B4991718-6854-47E3-8919-07401D897C4A}" src="https://github.com/user-attachments/assets/77910d32-e1d2-46ff-878c-75e0f5a8df94" />
