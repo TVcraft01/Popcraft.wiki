@@ -75,7 +75,7 @@
 <img width="347" height="164" alt="{B4D8A576-14EB-491F-B947-375B23D44AB6}" src="https://github.com/user-attachments/assets/37e9d70d-d6ef-4cc3-89d5-07b733b131fd" />
 
 ***
-<img width="394" height="384" alt="{6B217822-6E03-4B73-83DA-2726DBC4FC30}" src="https://github.com/user-attachments/assets/f007fce6-d68f-4075-a960-4dd20397617f" />
+<img width="312" height="252" alt="{96679291-7A12-4841-8446-E4E329CD81D0}" src="https://github.com/user-attachments/assets/af26469c-51ac-4915-9dc1-07b6b1c1e9ed" />
 
 # How to add more pops
 1. Un zip the pack by right clicking and selecting "Extract all".
@@ -102,7 +102,7 @@
 <img width="348" height="163" alt="{371F4A5C-BBDD-4467-947C-60A1EC3CAA4B}" src="https://github.com/user-attachments/assets/0bd0df89-439b-41d9-9fd3-256f5a1aa3b4" />
 
 ***
-<img width="394" height="384" alt="{6B217822-6E03-4B73-83DA-2726DBC4FC30}" src="https://github.com/user-attachments/assets/f007fce6-d68f-4075-a960-4dd20397617f" />
+<img width="312" height="252" alt="{96679291-7A12-4841-8446-E4E329CD81D0}" src="https://github.com/user-attachments/assets/2546728b-cc91-40af-ad1b-6666f09e0291" />
 
 # Errors
 ***
