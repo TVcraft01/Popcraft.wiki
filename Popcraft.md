@@ -1,4 +1,4 @@
-#  **Welcome to the Popcraft wiki!**
+#  **Welcome to the Popcraft's wiki!**
 
 # How to Change skin
 1. Un zip the pack by right clicking and selecting "Extract all"
